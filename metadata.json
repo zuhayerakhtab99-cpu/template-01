@@ -1,0 +1,6 @@
+{
+  "name": "MCA Reinforcement Ltd",
+  "description": "Steel fixing and reinforcement subcontractor led by Max Cera in London, United Kingdom. Ground beams, transfer beams, crane bases, slabs, and multi-storey rebar packages.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

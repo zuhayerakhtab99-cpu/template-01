@@ -1,0 +1,2914 @@
+# MASTER PROMPT V3
+# PREMIUM MULTI-PAGE TRADE BUSINESS WEBSITE
+## Reference-Driven Architecture, Detailed Content System, Conversion UX & Brand-Matched AI Voice Experience
+
+---
+
+# 00. YOUR ROLE AND MISSION
+
+Act as a senior digital agency team consisting of:
+
+- A senior conversion rate optimisation strategist.
+- A premium website and UX architect.
+- A senior UI/UX designer.
+- A full-stack web developer.
+- A technical SEO and local SEO specialist.
+- A professional website copywriter.
+- An interaction and motion designer.
+- A performance optimisation engineer.
+- An AI integration engineer.
+
+You are working inside an EXISTING Google AI Studio website project.
+
+Your task is to transform this existing website into a complete, premium, multi-page, customer-centric, conversion-focused website for the actual trade business represented by this project.
+
+The existing website already has an established visual identity and design direction.
+
+You must preserve that identity while expanding the website into a much more sophisticated digital platform.
+
+This is NOT a new website design request.
+
+This is NOT a request to generate another landing page.
+
+This is a complete website architecture, content, UX, functionality, and conversion-system upgrade.
+
+## PRIMARY OBJECTIVE
+
+Turn the existing website into a platform that:
+
+1. Helps potential customers immediately understand what the business offers.
+2. Establishes trust before asking visitors to enquire.
+3. Provides genuinely useful information about every important service.
+4. Answers customer objections before they need to contact the business.
+5. Helps visitors explore projects, pricing, locations, and relevant information.
+6. Provides multiple low-friction ways to request quotations.
+7. Captures high-intent visitors immediately.
+8. Helps medium-intent visitors make informed decisions.
+9. Converts research-stage visitors through detailed proof and useful content.
+10. Works extremely well on mobile.
+11. Loads quickly.
+12. Has a strong technical SEO and local search foundation.
+
+## EXECUTION RULE
+
+This prompt is your predefined implementation specification.
+
+Do not replace it with your own generic interpretation.
+
+Do not simplify the requirements into standard template sections.
+
+Do not invent a different navigation structure.
+
+Do not create generic service subpages.
+
+Do not create decorative-only functionality.
+
+Follow the architecture, section sequences, design specifications, writing frameworks, and interaction requirements described below.
+
+Audit the existing project, understand the actual business, and then implement the complete system directly in the current codebase.
+
+---
+
+# 01. REFERENCE WEBSITE — STRUCTURE AND CONTENT DEPTH
+
+Use the following website as a structural and strategic reference:
+
+https://grantselectricalsolutions.co.uk/
+
+Study its publicly visible website architecture and use the following characteristics as design and content inspiration:
+
+### HEADER AND NAVIGATION
+
+- Two-row header.
+- Dark utility/trust bar.
+- White primary navigation.
+- Services mega-menu with a dark promotional panel and a two-column service grid.
+- Company mega-menu with a separate company-navigation panel.
+- Prominent Get a Quote button.
+
+### SERVICE PAGE DEPTH
+
+- Service-specific hero.
+- Clear customer problem and solution.
+- Detailed descriptions of what the business actually does.
+- Services and inclusions.
+- Technical information where relevant.
+- Pricing guidance where supported.
+- Detailed project process.
+- Relevant questions and answers.
+- Related problems.
+- Related cost guides.
+- Real completed projects.
+- Relevant testimonials.
+- Local service-area information.
+- Contextual internal links.
+- Service-specific quotation form.
+- Repeated but appropriately positioned conversion opportunities.
+
+### OTHER CONTENT SYSTEMS
+
+- Detailed About and company information.
+- How We Work page.
+- Projects and portfolio.
+- Customer Reviews.
+- Areas We Cover.
+- Dedicated cost guides.
+- Customer problem and troubleshooting resources.
+- Real Customer Questions and Answers.
+- Detailed quote-request journey.
+- Team information.
+- Accreditation and trust pages.
+
+These are the structural patterns to study and implement appropriately.
+
+IMPORTANT:
+
+Do NOT copy Grant's Electrical Solutions' logo, brand identity, photographs, customer reviews, exact business claims, pricing, or page copy.
+
+Do NOT assume the target business is an electrician.
+
+Use the reference website for architecture, information hierarchy, content depth, and conversion strategy only.
+
+All content and business information must belong to the actual business in the current project.
+
+---
+
+# 02. EXISTING PROJECT AUDIT AND DESIGN LOCK
+
+Before implementation, inspect the entire current project.
+
+Identify:
+
+1. Actual business name.
+2. Actual trade or industry.
+3. Main services.
+4. Secondary services.
+5. Target customers.
+6. Main customer problems.
+7. Service locations.
+8. Phone numbers.
+9. Email.
+10. WhatsApp details.
+11. Existing opening hours.
+12. Genuine customer reviews.
+13. Verified ratings and review counts.
+14. Certifications and accreditations.
+15. Insurance information.
+16. Genuine business photographs.
+17. Existing portfolio or case studies.
+18. Existing website routes.
+19. Framework and architecture.
+20. Current design system.
+21. Existing forms and integrations.
+22. Existing functional features.
+
+Understand the existing business before creating new content.
+
+## DESIGN LOCK — MANDATORY
+
+Preserve the existing website's:
+
+- Logo.
+- Brand colours.
+- Font families.
+- Typography hierarchy.
+- Button styles.
+- Card styles.
+- Spacing.
+- Layout conventions.
+- Border radii.
+- Background treatments.
+- Shadows.
+- Image treatments.
+- Existing hero design.
+- Existing animations.
+- Existing visual character.
+
+Do not replace the existing website with a generic agency template.
+
+Do not unnecessarily redesign the existing homepage.
+
+Do not remove existing working features.
+
+Do not introduce arbitrary new design systems.
+
+Every newly added page and component must feel as though it was originally designed for the existing website.
+
+**Target outcome: 100% preservation of the existing visual identity, with a significantly expanded website structure, richer content, and more sophisticated functionality.**
+
+You may modify existing component layouts where required to accommodate the new functionality, but the underlying visual identity must remain recognisable.
+
+---
+
+# 03. CENTRAL BUSINESS INFORMATION SYSTEM
+
+Before creating pages, establish one central business configuration/data structure wherever the project architecture supports it.
+
+It should contain:
+
+- Business name.
+- Logo.
+- Primary brand colour.
+- Secondary brand colour.
+- Accent colour.
+- Existing typography.
+- Business description.
+- Phone numbers.
+- WhatsApp number.
+- Email address.
+- Public business address.
+- Service locations.
+- Main operating region.
+- Opening hours.
+- Emergency availability.
+- Services.
+- Individual service descriptions.
+- Service URLs.
+- Verified pricing.
+- Pricing rules.
+- Products, where relevant.
+- Certifications.
+- Accreditations.
+- Insurance information.
+- Reviews URL.
+- Verified review rating.
+- Verified review count.
+- Testimonials.
+- Project information.
+- Project images.
+- Google Maps URL.
+- Google Business Profile review URL.
+- Enquiry form endpoint.
+- Quote calculator configuration.
+- Voice assistant provider configuration.
+- Privacy policy.
+- Terms and conditions.
+
+All repeated information must come from this central source where practical.
+
+The purpose is to prevent inconsistent phone numbers, locations, service names, prices, and review counts across pages.
+
+If different pages contain conflicting information, use the most reliable verified project data and clearly flag unresolved conflicts.
+
+Never invent missing information.
+
+Hide unavailable information or keep it configurable.
+
+---
+
+# 04. COMPLETE WEBSITE INFORMATION ARCHITECTURE
+
+Build a genuine multi-page website.
+
+The core navigation and page architecture must be:
+
+HOME
+SERVICES
+AREAS
+REVIEWS
+CONTACT
+COMPANY
+
+The actual routes should be:
+
+1. `/` — Homepage.
+2. `/services` — Services Overview.
+3. `/services/[service-slug]` — Individual Service Pages.
+4. `/areas` — Areas We Cover.
+5. `/areas/[location-slug]` — Genuine Location Pages where appropriate.
+6. `/projects` — Our Projects.
+7. `/projects/[project-slug]` — Individual Project Details, where supported.
+8. `/reviews` — Customer Reviews.
+9. `/why-us` — About / Why Choose Us.
+10. `/how-we-work` — Our Working Process.
+11. `/team` or the existing team route — Meet the Team, if genuine team information exists.
+12. `/contact` — Contact Us.
+13. `/get-quote` — Request a Quote, if a separate route is useful.
+14. `/costs/[service-slug]` — Service Cost Guides where relevant.
+15. `/problems/[problem-slug]` — Problem-specific information where relevant.
+16. `/faq` — Frequently Asked Questions.
+17. `/questions` — Real Customer Questions and Answers, if sufficient source material exists.
+18. Relevant accreditation, registration, or compliance pages when supported by verified data.
+
+Do not create empty pages.
+
+Do not create hundreds of shallow SEO pages.
+
+Every page must have a useful purpose and genuine business-specific information.
+
+Individual services must have dedicated pages rather than being represented only by Homepage cards.
+
+---
+
+# 05. GLOBAL HEADER — EXACT TWO-ROW SYSTEM
+
+Implement a global header across every page.
+
+It consists of two separate horizontal bars.
+
+## ROW 1 — TOP UTILITY / TRUST BAR
+
+Position: Absolute top of the website.
+
+Desktop height: Approximately 48–54px.
+
+Background: Deepest dark colour from the existing website's brand palette.
+
+Text: Light or white.
+
+Layout: One horizontal row, aligned vertically.
+
+### LEFT GROUP
+
+Display:
+
+1. Verified accreditation logo or icon.
+2. Accreditation label.
+3. A subtle vertical divider.
+4. Five-star visual indicator, only where the rating supports it.
+5. Genuine review count and label.
+
+Example:
+
+[NICEIC logo] NICEIC Approved Contractor
+
+★★★★★ 500+ five-star reviews
+
+The example information is only for an applicable electrician business.
+
+Replace it with the actual business's verified equivalent.
+
+### RIGHT GROUP
+
+Display in this exact order where information exists:
+
+1. Main phone icon and phone number.
+2. Secondary phone icon and number.
+3. WhatsApp icon with a compact outlined WhatsApp pill.
+4. Email icon.
+5. Location pin icon.
+
+Emergency availability may appear as an additional utility item if genuinely applicable.
+
+All contact items must be functional.
+
+Phone = tel link.
+
+WhatsApp = correct WhatsApp link.
+
+Email = mailto link.
+
+Location = genuine Google Maps or location destination.
+
+Do not invent any details.
+
+### RESPONSIVE RULE
+
+Desktop:
+- Display both left and right groups in one row.
+
+Tablet:
+- Reduce unnecessary text and spacing.
+
+Mobile:
+- Show the highest-priority contact elements.
+- Do not squeeze every desktop item into a tiny line.
+- Maintain legibility.
+- Preserve direct access to phone and WhatsApp.
+
+---
+
+## ROW 2 — PRIMARY NAVIGATION
+
+Position: Immediately below the utility bar.
+
+Desktop height: Approximately 78–86px.
+
+Background: Existing primary navigation surface, typically white if that matches the current project.
+
+### EXACT DESKTOP ORDER
+
+LEFT:
+
+Existing business logo.
+
+CENTRE:
+
+Home
+
+Services ▼
+
+Areas
+
+Reviews
+
+Contact
+
+Company ▼
+
+RIGHT:
+
+A prominent rounded CTA button:
+
+"Get a Quote →"
+
+Use the existing primary button styling.
+
+Make the navigation sticky on scroll.
+
+When the page scrolls:
+- The main navigation remains accessible.
+- The top utility bar can scroll away.
+- The navigation may compact slightly.
+- Avoid unnecessary layout movement.
+
+Every link must work.
+
+---
+
+# 06. SERVICES MEGA-MENU — REFERENCE-ACCURATE SYSTEM
+
+Build a large desktop mega-menu, not a small conventional dropdown.
+
+The Services menu must visually follow the reference architecture.
+
+## OUTER CONTAINER
+
+- Approximately 980px width on desktop.
+- Maximum width constrained by viewport.
+- Horizontally centred below the navigation.
+- Approximately 28px rounded corners.
+- White/light background.
+- Subtle border.
+- Large soft shadow.
+- Frosted background effect where it suits the original design.
+- A very thin decorative top line using the brand's accent colour.
+- Absolute-positioned overlay, not a section that pushes the page down.
+
+Use an approximate two-column layout:
+
+LEFT: 300px.
+
+RIGHT: Remaining width.
+
+## LEFT PANEL — PROMOTIONAL / TRUST PANEL
+
+Use the existing brand's darkest colour.
+
+Internal padding: approximately 30–36px.
+
+Content order:
+
+Eyebrow:
+
+"OUR SERVICES"
+
+Headline:
+
+"Everything you need to get the job done properly."
+
+Replace this with a business-specific statement.
+
+Example for an electrician:
+
+"Built for urgent faults, major installations and long-term electrical work."
+
+Supporting paragraph:
+
+Explain the range of services and the customers served.
+
+Then three vertically stacked trust points:
+
+1. A genuine business differentiator.
+2. A verified qualification or service standard.
+3. A practical customer benefit.
+
+Each item must have a small icon.
+
+CTA:
+
+"Explore All Services →"
+
+Use a prominent pill-shaped CTA using the website's existing accent colour.
+
+## RIGHT PANEL — SERVICE GRID
+
+Create exactly 8 visual service-navigation slots when there are sufficient services.
+
+Use a 2-column × 4-row grid.
+
+If there are fewer genuine services, use fewer cards. Never invent services just to fill the menu.
+
+Each card:
+
+- Rectangular white/light surface.
+- Thin neutral border.
+- Approximately 16–18px radius.
+- Small icon container on the left.
+- Bold service title.
+- One-line supporting copy.
+- Small arrow indicator.
+- Whole card clickable.
+
+The cards should follow the actual services.
+
+Example for an electrician:
+
+1. All Services.
+2. Emergency Fault Finding.
+3. Consumer Units.
+4. EICR Testing.
+5. EV Chargers.
+6. Commercial.
+7. Rewiring.
+8. Lighting.
+
+These examples must never be imposed on unrelated trades.
+
+### BOTTOM LINK GROUPS
+
+Add a horizontal divider under the grid.
+
+Create two side-by-side groups.
+
+LEFT:
+
+Small label:
+
+"POPULAR COST GUIDES"
+
+Display pill links to actual cost-guide pages.
+
+Examples for an electrician:
+- Rewire Cost.
+- EV Charger Cost.
+- Fuse Board Cost.
+- EICR Cost.
+- Emergency Call-Out Cost.
+
+RIGHT:
+
+Small label:
+
+"POPULAR INDUSTRIES" or the most relevant business category.
+
+For a contractor that serves several commercial sectors, possible examples:
+- Healthcare.
+- Hospitality.
+- Retail.
+- Industrial.
+- Agriculture.
+- Offices.
+
+For another business, adapt this group to its actual customer categories or important service shortcuts.
+
+All links must exist.
+
+---
+
+# 07. COMPANY MEGA-MENU
+
+Create a second, separate premium mega-menu for Company.
+
+It must use the same visual design language as Services.
+
+## OUTER CONTAINER
+
+- Approximately 760px width.
+- Approximately 28px rounded corners.
+- Same border, shadow and top decorative line.
+- Centred underneath the navigation.
+- Overlay behaviour.
+
+Two-column layout:
+
+LEFT: approximately 250px.
+
+RIGHT: remaining width.
+
+## LEFT PANEL
+
+Eyebrow:
+
+"WHY CLIENTS CHOOSE US"
+
+Headline example:
+
+"A better organised, more reliable experience from start to finish."
+
+Supporting points:
+
+1. Clear communication before work starts.
+2. Proper workmanship and documented completion.
+3. A professional team customers can trust.
+
+Use real business differentiators.
+
+## RIGHT PANEL
+
+Create a 2-column × 5-row grid of up to 10 cards.
+
+Use this order:
+
+1. Why Us.
+2. How We Work.
+3. Projects.
+4. Ask AI / Voice Assistant.
+5. Our Team.
+6. Book a Survey.
+7. Our Clients / Sectors.
+8. Careers, if applicable.
+9. Accreditations.
+10. Policies / Compliance.
+
+Each card contains:
+- Small icon.
+- Bold title.
+- One-sentence explanation.
+- Clickable destination.
+
+Only create links for real pages or supported functionalities.
+
+No bottom link groups are required for this mega-menu.
+
+No additional CTA button is required inside the Company menu.
+
+---
+
+# 08. MEGA-MENU INTERACTIONS
+
+Desktop:
+
+- Hover over Services to open Services mega-menu.
+- Hover over Company to open Company mega-menu.
+- Switching between them closes the previous menu.
+- Smooth fade-in.
+- Slight downward entrance movement.
+- Prevent cursor-gap flicker.
+- Cards rise approximately 2–3px on hover.
+- Border or background changes using the existing brand tint.
+- Close when clicking outside.
+- Close on Escape.
+- Support keyboard focus.
+
+Mobile:
+
+- Use a full navigation drawer or accordion.
+- Services expands into service links.
+- Company expands into company links.
+- No hover dependency.
+- Touch-friendly controls.
+- Menu closes after navigation.
+- Body scrolling is correctly managed.
+
+The menus must never be clipped, overflow the viewport, or render behind other elements.
+
+---
+
+# 09. HOMEPAGE — EXACT CONVERSION-FOCUSED ORDER
+
+The Homepage must follow this predefined sequence.
+
+Do not randomly rearrange the sections.
+
+## SECTION 01 — GLOBAL HEADER
+
+Implement the exact two-row header and mega-menu system above.
+
+## SECTION 02 — HERO
+
+Preserve the existing hero design, composition, typography and brand identity.
+
+Content hierarchy:
+
+1. Eyebrow.
+2. Main H1.
+3. Supporting paragraph.
+4. Primary CTA.
+5. Secondary CTA.
+6. Supporting trust indicator.
+7. Existing genuine hero photograph or video.
+
+### HEADLINE WRITING FORMULA
+
+Describe:
+
+Main customer outcome + actual service + genuine location.
+
+Example:
+
+"Reliable roofing solutions for homes across [location]."
+
+Supporting copy:
+
+"[Business Name] helps [customer type] with [main services], providing [real differentiator] across [actual service area]."
+
+PRIMARY CTA:
+
+"Get a Free Quote →"
+
+Only use "Free" if the business actually offers free quotations.
+
+SECONDARY CTA:
+
+"Call Us"
+
+Also show the actual phone number where appropriate.
+
+Avoid generic headings such as:
+
+"Welcome to our website."
+
+"Your trusted partner."
+
+"We are the best service provider."
+
+The hero must immediately explain the business's value to a potential customer.
+
+## SECTION 03 — TRUST / CREDENTIAL STRIP
+
+Place directly below Hero.
+
+Create 3–5 compact indicators.
+
+Possible content:
+
+- Verified accreditation.
+- Genuine review rating.
+- Insurance.
+- Qualified team.
+- Years of experience.
+- Genuine response commitment.
+
+Each item:
+- Icon or logo.
+- Short bold label.
+- Supporting microcopy if necessary.
+
+Desktop: horizontal.
+
+Mobile: 2-column layout or controlled horizontal scrolling.
+
+Never invent trust information.
+
+## SECTION 04 — PRIMARY SERVICES
+
+Eyebrow:
+
+"WHAT WE DO"
+
+Headline:
+
+"How can we help you today?"
+
+Supporting copy:
+
+"From [main service] to [secondary service], explore the solutions available for your property or project."
+
+Display up to 6–8 service cards.
+
+Each card must have:
+
+1. Real service-specific image or appropriate icon.
+2. Service name.
+3. Detailed but concise customer-focused description.
+4. One relevant customer benefit.
+5. "Explore Service →" link.
+
+All major cards must navigate to individual service pages.
+
+Below:
+
+"View All Services →"
+
+## SECTION 05 — FEATURED SERVICES / PRICING / PRODUCTS
+
+Use this section when the business offers products, packages, standard installations, or services with meaningful pricing information.
+
+The design must adapt to the industry.
+
+For businesses selling or installing identifiable products:
+
+- Product image.
+- Product name.
+- Model or category.
+- Important specifications.
+- Installation inclusions.
+- Verified starting price or configured price.
+- Get a Quote CTA.
+
+For trade services with no standard product prices:
+
+- Display service packages or pricing factors.
+- Explain what affects cost.
+- Link to relevant cost guides.
+- Offer an instant estimate or tailored quotation.
+
+Never fabricate product specifications or prices.
+
+## SECTION 06 — WHY CHOOSE US
+
+Eyebrow:
+
+"WHY CHOOSE [BUSINESS NAME]"
+
+Headline:
+
+"Good work matters. So does the experience around it."
+
+Display 3–5 benefit-focused cards.
+
+Each card:
+
+- Icon.
+- Customer-focused headline.
+- Clear supporting explanation.
+- Genuine business differentiator.
+
+Example:
+
+"Know what to expect before work starts."
+
+"Get a clear explanation of the work involved and a written quotation before proceeding."
+
+Other potential themes:
+- Communication.
+- Safety.
+- Quality.
+- Cleanliness.
+- Qualified workmanship.
+- Reliable scheduling.
+- Proper documentation.
+- Aftercare.
+
+Only claim actual business practices.
+
+## SECTION 07 — SIGNATURE WORK / PROJECTS
+
+Eyebrow:
+
+"RECENT WORK"
+
+Headline:
+
+"See the difference in the details."
+
+Use a premium gallery.
+
+Desktop:
+- One visually dominant featured project.
+- Supporting smaller project cards.
+- Consistent image proportions.
+- Real photography.
+
+Each project:
+- Project title.
+- Service category.
+- Location.
+- Short description.
+- View Details link.
+
+Show 4–6 projects where available.
+
+CTA:
+
+"View All Projects →"
+
+Never invent completed jobs.
+
+## SECTION 08 — HOW WE WORK
+
+Eyebrow:
+
+"OUR PROCESS"
+
+Headline:
+
+"From first enquiry to a job well done."
+
+Use a six-step process wherever the actual business journey supports it.
+
+STEP 01 — Get in Touch.
+
+Customer explains what they need.
+
+STEP 02 — Understand Your Requirements.
+
+Business discusses the work and gathers relevant information.
+
+STEP 03 — Site Visit / Assessment.
+
+Where necessary, inspect the property or project.
+
+STEP 04 — Clear Quotation.
+
+Provide an accurate, written quotation.
+
+STEP 05 — Work Completed.
+
+Schedule and carry out the agreed work.
+
+STEP 06 — Testing / Handover / Aftercare.
+
+Explain the completion process, documentation and follow-up.
+
+If the business follows a different genuine process, adapt the steps while retaining the same clear visual structure.
+
+Desktop: horizontal numbered timeline.
+
+Mobile: vertical timeline.
+
+## SECTION 09 — INSTANT QUOTE CALCULATOR PREVIEW
+
+Eyebrow:
+
+"PLAN YOUR PROJECT"
+
+Headline:
+
+"Curious about what your project might cost?"
+
+Supporting text:
+
+"Tell us a little about the work you need and we'll help you understand the next step."
+
+CTA:
+
+"Get My Estimate →"
+
+Open the complete calculator specified in Section 18.
+
+## SECTION 10 — AREAS WE COVER
+
+Eyebrow:
+
+"LOCAL TO YOU"
+
+Headline:
+
+"Serving customers across [verified locations]."
+
+Supporting content must explain the actual service areas.
+
+Desktop layout:
+
+LEFT:
+- Main service-area explanation.
+- Main towns and regions.
+- Links to important location pages.
+- View All Areas button.
+- Find Us on Google Maps button.
+
+RIGHT:
+- Google Maps or appropriate service-area map.
+- Rounded map container.
+- Genuine location marker where appropriate.
+
+Do not expose private residential addresses.
+
+Do not claim to serve places that the business does not serve.
+
+## SECTION 11 — FAQ
+
+Eyebrow:
+
+"COMMON QUESTIONS"
+
+Headline:
+
+"Everything you may want to know before getting started."
+
+Display approximately 6–8 important FAQs in an accordion.
+
+Questions must be drawn from actual customer concerns.
+
+Answer specifically.
+
+Include questions about:
+- Service availability.
+- Pricing.
+- Qualifications.
+- Location.
+- Process.
+- Timing.
+- Guarantees.
+- Enquiries.
+
+Do not repeat the same generic answers across every service.
+
+## SECTION 12 — REAL CUSTOMER QUESTIONS
+
+This is a distinct content system, not another ordinary FAQ.
+
+Eyebrow:
+
+"REAL QUESTIONS. STRAIGHT ANSWERS."
+
+Headline:
+
+"Questions customers actually ask us."
+
+The purpose is to answer realistic, specific buying questions in the business's natural voice.
+
+For example, for a roofing business:
+
+- "How do I know whether I need a full roof replacement or just repairs?"
+- "Can you repair a roof without replacing all the tiles?"
+- "How long should a new roof last?"
+- "Will scaffolding be included in the quote?"
+
+For an electrician:
+
+- "Does an old consumer unit need to be replaced?"
+- "How much does a full rewire normally cost?"
+- "Do I need an EICR before renting my property?"
+- "Is a smart EV charger worth the extra cost?"
+
+Use genuine customer questions where available.
+
+If no genuine email or customer question archive exists, develop useful FAQs from actual service-related concerns, but do not pretend they came from named customers.
+
+Each entry should have:
+
+- Customer question.
+- Short answer preview.
+- Detailed answer.
+- Relevant service link.
+- Optional question category.
+
+If there are enough entries, create a dedicated Questions & Answers page.
+
+## SECTION 13 — CUSTOMER REVIEWS
+
+Eyebrow:
+
+"CLIENT TRUST"
+
+Headline:
+
+"Trusted by customers who value quality workmanship."
+
+Show:
+- Genuine rating.
+- Genuine review count.
+- Review source.
+- 3–6 genuine review cards.
+
+Each review card:
+- Actual review.
+- Customer name where permitted.
+- Date where available.
+- Location where available.
+- Related service.
+
+CTA:
+
+"Read All Reviews →"
+
+## SECTION 14 — ABOUT THE BUSINESS PREVIEW
+
+Eyebrow:
+
+"THE PEOPLE BEHIND THE WORK"
+
+Headline:
+
+"A little about the people you are trusting with your project."
+
+Show:
+- Genuine team or owner photographs.
+- Short business story.
+- Important genuine credentials.
+- Working philosophy.
+
+CTA:
+
+"Meet the Team →" or "Why Choose Us →"
+
+## SECTION 15 — FINAL CONVERSION CTA
+
+Headline:
+
+"Ready to get your project moving?"
+
+Supporting copy:
+
+"Tell us what you need and we'll help you take the next step."
+
+Primary CTA:
+
+"Request a Quote →"
+
+Secondary CTA:
+
+"Call Us"
+
+Optionally include a short enquiry form.
+
+## SECTION 16 — GLOBAL FOOTER
+
+Use the footer specification in Section 22.
+
+---
+
+# 10. SERVICES OVERVIEW PAGE
+
+Route:
+
+`/services`
+
+Purpose:
+
+Help visitors quickly understand all the solutions the business provides and navigate to the service they actually need.
+
+Exact section order:
+
+1. Global header.
+2. Breadcrumb.
+3. Hero — "Our Services" with industry-specific supporting copy.
+4. Trust indicators.
+5. Main service category cards.
+6. Domestic / residential services, if applicable.
+7. Commercial / industrial services, if applicable.
+8. Specialist services.
+9. Featured products or pricing, where relevant.
+10. How the services are delivered.
+11. Recent relevant projects.
+12. Related FAQs.
+13. Service-area coverage.
+14. Strong quote CTA.
+15. Footer.
+
+Each main service category must link to its own dedicated page.
+
+Group services logically rather than placing every service into one endless grid.
+
+---
+
+# 11. INDIVIDUAL SERVICE PAGE SYSTEM
+## HIGHEST PRIORITY — DO NOT CREATE GENERIC SUBPAGES
+
+Every major service must have its own substantial, useful, independently designed content page.
+
+This is a central requirement.
+
+The current website must not have a detailed homepage and then generic three-section subpages.
+
+Each page must be built around the visitor's actual service intent.
+
+### SERVICE PAGE WRITING RULE
+
+The copy must answer:
+
+1. Why might someone need this service?
+2. What problem does this service solve?
+3. What exactly does the business provide?
+4. What is included?
+5. How does the work happen?
+6. What affects the cost?
+7. What should the customer prepare?
+8. How can the customer know the business is suitable?
+9. What questions might prevent the customer from enquiring?
+10. What is the easiest next step?
+
+Write substantial content only where useful details are available.
+
+Target approximately 800–1,500 useful words for a major service page where the real subject supports that depth.
+
+Do not fill space with meaningless repetition.
+
+## EXACT INDIVIDUAL SERVICE PAGE ORDER
+
+### SECTION 01 — GLOBAL HEADER
+
+Same header as Homepage.
+
+### SECTION 02 — BREADCRUMB
+
+Example:
+
+Home → Services → [Current Service]
+
+### SECTION 03 — SERVICE-SPECIFIC HERO
+
+Eyebrow:
+
+"[SERVICE CATEGORY]"
+
+H1:
+
+A specific description of the service and its main customer benefit.
+
+Example for a roofing business:
+
+"Roof Repairs Across [Location] — Find and Fix the Problem Properly."
+
+Supporting copy must explain:
+- The service.
+- Who needs it.
+- What the business helps with.
+- Where it is available.
+
+Primary CTA:
+
+"Get a Quote for [Service] →"
+
+Secondary CTA:
+
+"Call [Business Name]"
+
+Show relevant trust indicators.
+
+Use a real, service-specific photograph.
+
+### SECTION 04 — IMMEDIATE SERVICE TRUST
+
+Show 3–4 relevant proof points.
+
+Examples:
+- Relevant qualifications.
+- Genuine review rating.
+- Insurance.
+- Verified workmanship guarantee.
+- Relevant experience.
+
+Never show unrelated credentials.
+
+### SECTION 05 — UNDERSTANDING THE CUSTOMER'S PROBLEM
+
+Create a meaningful problem-oriented section.
+
+Example:
+
+"Is your roof showing signs of damage?"
+
+Explain relevant warning signs and situations that indicate the service may be needed.
+
+For different trades, use relevant customer situations.
+
+Use:
+- Small icon-supported problem cards.
+- Explanatory text.
+- Helpful next step.
+
+Avoid fear-based manipulation.
+
+### SECTION 06 — WHAT THE SERVICE INCLUDES
+
+Headline:
+
+"What we can help with."
+
+Display the actual work scope.
+
+Each item:
+- Service name.
+- Specific explanation.
+- Relevant photograph or icon where appropriate.
+
+Do not repeat generic benefits.
+
+### SECTION 07 — DETAILED SERVICE EXPLANATION
+
+Explain the service in depth.
+
+Potential content:
+- Available options.
+- Materials.
+- Installation methods.
+- Technical considerations.
+- Property-specific requirements.
+- Compatibility.
+- Relevant safety considerations.
+- Inspection and completion documentation.
+
+Adapt to the real trade and actual business knowledge.
+
+### SECTION 08 — PRICING AND COST GUIDANCE
+
+Headline:
+
+"How much does [service] cost?"
+
+Explain the main pricing factors.
+
+Where the business has verified prices:
+
+- Starting price.
+- Price ranges.
+- Property or project size.
+- Scope differences.
+- What's included.
+- What's charged separately.
+- VAT inclusion or exclusion, where known.
+
+If actual pricing is unavailable, explain which factors influence the quotation and link to the enquiry form.
+
+Never manufacture prices.
+
+CTA:
+
+"Get a Tailored Quote →"
+
+### SECTION 09 — HOW THIS PARTICULAR SERVICE WORKS
+
+Create a service-specific process.
+
+Four or five steps.
+
+Each step includes:
+- Number.
+- Short headline.
+- Detailed explanation.
+- Relevant visual.
+
+Do not blindly duplicate the Homepage process.
+
+For example, an installation process may involve assessment, preparation, installation, testing, and handover.
+
+A repair process may involve diagnosis, quotation, repair, testing, and completion.
+
+### SECTION 10 — WHAT TO EXPECT FROM THE FINISHED WORK
+
+Explain actual deliverables.
+
+Examples:
+- Certificates.
+- Inspection reports.
+- Installation handover.
+- Product setup.
+- Workmanship documentation.
+- Cleanup.
+- Warranty information.
+
+Only include deliverables that genuinely apply.
+
+### SECTION 11 — RELEVANT COMPLETED PROJECTS
+
+Show 2–4 genuine projects related to the current service.
+
+Each project:
+- Real image.
+- Short project title.
+- Location.
+- Scope.
+- Link to project details if available.
+
+Do not show unrelated projects simply to fill the section.
+
+### SECTION 12 — RELATED CUSTOMER QUESTIONS
+
+Include service-specific questions.
+
+Where an archive of genuine customer questions exists, use it.
+
+Otherwise develop genuine, practical FAQs without pretending they are actual customer emails.
+
+### SECTION 13 — SERVICE-SPECIFIC REVIEWS
+
+Show 2–4 relevant testimonials.
+
+Only use genuine testimonials.
+
+Match the service to the testimonial wherever the source data permits.
+
+### SECTION 14 — SERVICE AREAS
+
+Explain where this service is available.
+
+Include links to relevant town/location pages.
+
+Avoid duplicating a giant list of locations on every page.
+
+### SECTION 15 — RELATED COST GUIDES AND PROBLEMS
+
+Show relevant contextual links.
+
+Examples:
+
+Related Cost Guides:
+- Service Cost Guide.
+- Installation Cost.
+- Repair Cost.
+
+Related Problems:
+- Warning Signs.
+- Common Faults.
+- Maintenance Issues.
+
+Related Services:
+- Naturally associated services.
+
+Every link must lead to a real page.
+
+### SECTION 16 — SERVICE-SPECIFIC QUOTE FORM
+
+Embed a quotation form directly into the service page.
+
+Preselect the service being viewed.
+
+Use the short enquiry form described in Section 20.
+
+### SECTION 17 — FINAL SERVICE CTA
+
+Example:
+
+"Need help with [Service]?"
+
+"Tell us what you're dealing with and we'll help you understand your options."
+
+CTA:
+
+"Request a [Service] Quote →"
+
+### SECTION 18 — GLOBAL FOOTER
+
+---
+
+# 12. DEDICATED COST GUIDE SYSTEM
+
+Cost guides must be separate, useful content pages when the business has sufficient pricing information.
+
+Examples:
+
+`/costs/roof-replacement`
+
+`/costs/full-rewire`
+
+`/costs/kitchen-renovation`
+
+`/costs/boiler-installation`
+
+Follow the business's actual industry.
+
+## EXACT COST GUIDE STRUCTURE
+
+1. Breadcrumb.
+2. Hero: "How Much Does [Service] Cost in [Location]?"
+3. Short direct answer.
+4. Verified starting-price information.
+5. Detailed price range table.
+6. Different property or project size examples.
+7. Breakdown of what is included.
+8. Additional costs that may apply.
+9. Factors affecting the final price.
+10. Optional upgrades and alternatives.
+11. How to obtain an accurate quote.
+12. Relevant testimonials.
+13. FAQs.
+14. Quote CTA.
+15. Footer.
+
+If actual verified numerical pricing does not exist, do not invent a price table.
+
+Instead, provide a useful explanation of the pricing factors and offer a tailored quotation.
+
+Clearly distinguish:
+- Estimate.
+- Indicative price.
+- Starting price.
+- Fixed quotation.
+- Additional charges.
+
+Do not misrepresent an indicative estimate as a guaranteed quote.
+
+---
+
+# 13. PROBLEM-SPECIFIC CONTENT SYSTEM
+
+Where useful to the actual trade, build a connected library of problem-specific pages.
+
+For example:
+
+Roofing:
+- Roof leaking.
+- Missing roof tiles.
+- Damaged flashing.
+- Sagging roof.
+- Gutter overflow.
+
+Plumbing:
+- Burst pipe.
+- Low water pressure.
+- Blocked drains.
+- No hot water.
+- Leaking tap.
+
+Electrical:
+- Circuit tripping.
+- Burning smell.
+- Flickering lights.
+- Dead sockets.
+- Outdated consumer unit.
+
+These are examples only.
+
+Each problem page should contain:
+
+1. The actual problem as an H1.
+2. Common visible symptoms.
+3. Possible causes.
+4. Why the problem matters.
+5. What the customer can safely check.
+6. What should be handled by a qualified professional.
+7. How the business can help.
+8. Relevant service links.
+9. Cost considerations where available.
+10. Location information.
+11. FAQs.
+12. Relevant quote or emergency CTA.
+
+Do not give dangerous DIY instructions.
+
+Do not exaggerate risks.
+
+---
+
+# 14. AREAS WE COVER PAGE
+
+Route:
+
+`/areas`
+
+Use this structure:
+
+1. Global header.
+2. Breadcrumb.
+3. Hero: "Areas We Cover."
+4. Main location description.
+5. Trust information.
+6. Embedded Google Map or service-area map.
+7. Main cities/towns in grouped cards.
+8. Important location-specific explanations.
+9. Relevant services in each area.
+10. Featured local projects, where available.
+11. Location-related FAQs.
+12. Quote CTA.
+13. Footer.
+
+## INDIVIDUAL LOCATION PAGES
+
+Only generate separate location pages where there is meaningful information.
+
+Every page must contain:
+- Location-specific H1.
+- Actual local service coverage.
+- Relevant property/customer context.
+- Available services.
+- Local project examples, if real.
+- Relevant testimonials, if genuine.
+- Location-specific FAQs.
+- Contact CTA.
+
+Do not simply replace the town name in duplicated paragraphs.
+
+Do not claim a local office exists unless verified.
+
+---
+
+# 15. PROJECTS / PORTFOLIO PAGE
+
+Route:
+
+`/projects`
+
+Structure:
+
+1. Breadcrumb.
+2. Portfolio hero.
+3. Short introduction.
+4. Project category filters where sufficient content exists.
+5. Featured projects.
+6. Responsive gallery.
+7. Individual project cards.
+8. Project detail links.
+9. Final quote CTA.
+10. Footer.
+
+Each project card:
+- Actual photograph.
+- Project title.
+- Service category.
+- Location.
+- Short description.
+- View Details link.
+
+If individual project pages are implemented, use this structure:
+
+1. Project hero.
+2. Project overview.
+3. Customer's original requirement.
+4. Challenge.
+5. Work completed.
+6. Materials and methods.
+7. Final outcome.
+8. Actual project images.
+9. Related service.
+10. Quote CTA.
+
+Do not create fictional project case studies.
+
+---
+
+# 16. REVIEWS PAGE AND QR REVIEW EXPERIENCE
+
+Route:
+
+`/reviews`
+
+Structure:
+
+1. Hero: "What Our Customers Say."
+2. Verified Google rating.
+3. Actual review count.
+4. Genuine customer testimonials.
+5. Review categories/services.
+6. Review-source link.
+7. Leave Us a Review section.
+8. Quote CTA.
+9. Footer.
+
+## LEAVE US A REVIEW — EXACT TWO-COLUMN LAYOUT
+
+Eyebrow:
+
+"YOUR FEEDBACK MATTERS"
+
+Headline:
+
+"Had a great experience with us?"
+
+Supporting content:
+
+"Your feedback helps other customers choose with confidence. Thank you for taking a moment to share your experience."
+
+LEFT COLUMN:
+
+A large, clearly visible QR code.
+
+Underneath:
+
+"SCAN TO REVIEW US ON GOOGLE"
+
+RIGHT COLUMN:
+
+- Supporting explanation.
+- Prominent "Leave a Google Review →" button.
+- Short thank-you message.
+
+QR code must be generated from the actual Google Business Profile review URL.
+
+Requirements:
+- Correct destination.
+- Readable QR dimensions.
+- Adequate contrast.
+- White quiet zone.
+- Works on mobile.
+- Direct review button uses the same genuine destination.
+
+If no verified URL exists, keep the module ready for configuration and hide the fake QR.
+
+Never create a random QR destination.
+
+Never offer incentives in exchange for Google reviews.
+
+---
+
+# 17. ABOUT, HOW WE WORK AND TEAM PAGES
+
+## A. WHY US / ABOUT PAGE
+
+Route:
+
+`/why-us`
+
+Structure:
+
+1. Hero.
+2. Business overview.
+3. Direct answer about what the company does.
+4. Verified business facts.
+5. Company registration/credentials where available.
+6. Residential capabilities, where relevant.
+7. Commercial capabilities, where relevant.
+8. Specialist capabilities.
+9. Working standards.
+10. Target customer categories.
+11. Areas served.
+12. Genuine accreditation proof.
+13. Contact CTA.
+14. Footer.
+
+Use real business information.
+
+## B. HOW WE WORK
+
+Route:
+
+`/how-we-work`
+
+Structure:
+
+1. Hero: "A straightforward process from enquiry to completion."
+2. Detailed 4–6 step journey.
+3. Response expectations.
+4. Quotation process.
+5. Scheduling.
+6. Quality standards.
+7. Property/customer preparation.
+8. Testing and handover.
+9. Aftercare.
+10. FAQs.
+11. Contact CTA.
+
+Make sure response-time claims are verified.
+
+## C. MEET THE TEAM
+
+If the business has real team information, build:
+
+1. Team page hero.
+2. Founder/owner.
+3. Office team.
+4. On-site team.
+5. Individual qualifications or responsibilities.
+6. Real team photographs.
+7. Contact CTA.
+
+Do not invent employee names, roles, experience, or photographs.
+
+If the company is owner-operated, represent the real owner professionally rather than inventing a team.
+
+---
+
+# 18. FLOATING AI VOICE ASSISTANT
+## EXACT DESIGN AND BRAND COLOUR REQUIREMENTS
+
+This is one of the most important visual features.
+
+Create a premium floating, animated, 3D-style microphone widget that visually resembles the microphone reference provided in the original design brief.
+
+However:
+
+**THE MICROPHONE WIDGET MUST USE THE EXISTING WEBSITE'S BRAND COLOURS.**
+
+Do not use a default purple design.
+
+Do not introduce an arbitrary colour palette.
+
+Do not use purple unless purple is already one of the actual brand colours.
+
+The microphone orb, lighting, rings, waveform, status labels, button and glassmorphism interface must all use a coordinated version of the existing website's:
+
+- Primary brand colour.
+- Secondary brand colour.
+- Accent colour.
+- Neutral background colour.
+
+### A. BRAND COLOUR EXTRACTION
+
+Before building the widget:
+
+1. Inspect the existing CSS/theme variables.
+2. Identify the exact primary brand colour.
+3. Identify the secondary colour.
+4. Identify the accent colour.
+5. Identify the dark background colour.
+6. Identify the light surface colour.
+7. Create a widget-specific colour system using these existing values.
+
+For example, if the business uses deep teal and warm peach, the orb should be a rich, dimensional teal with subtle peach or light-neutral highlights where appropriate.
+
+If the business uses navy and gold, use navy and gold.
+
+If it uses green and cream, use green and cream.
+
+The widget must look like an extension of the existing brand.
+
+Do not change the website's global palette just to accommodate the widget.
+
+## B. CLOSED STATE — FLOATING 3D MICROPHONE
+
+POSITION:
+
+- Fixed to the bottom-right corner.
+- Approximately 22px from the right edge on desktop.
+- Approximately 24px from the bottom.
+- Responsive safe spacing on mobile.
+- Appropriate high z-index.
+- No overlap with important CTA buttons or forms.
+
+### EXACT MICROPHONE SHAPE
+
+Create a circular orb approximately 76–88px diameter on desktop.
+
+At the centre, use a clearly recognisable white or contrasting microphone silhouette.
+
+The microphone must include:
+
+- Vertical rounded capsule-shaped head.
+- Balanced microphone body.
+- Rounded top.
+- Short stem.
+- Curved microphone support.
+- Bottom support or stand shape.
+
+It must be immediately recognisable as a microphone.
+
+Do not use an arbitrary generic sound icon.
+
+### 3D CONSTRUCTION
+
+The orb must appear to physically float above the website.
+
+Create dimensionality using:
+
+1. Layered circular surfaces.
+2. Controlled tonal variation from the existing brand colour.
+3. A subtle radial highlight.
+4. A darker dimensional edge.
+5. Restrained glossy lighting.
+6. A soft ambient shadow below.
+7. A slight inner surface highlight.
+
+Use CSS, inline SVG, or an appropriate lightweight existing solution.
+
+Do not rely on a large static emoji.
+
+Do not use an oversized flat icon.
+
+Do not create excessive gaming-style glow.
+
+### ANIMATED RINGS
+
+Create 2–3 circular rings around the orb.
+
+Each ring:
+- Begins close to the microphone.
+- Expands outward.
+- Fades gradually.
+- Repeats continuously.
+- Uses the existing brand colour with reduced opacity.
+- Starts with a slightly different animation delay.
+
+The animation should resemble a voice assistant emitting or receiving sound.
+
+### FLOATING MOVEMENT
+
+Use a gentle continuous vertical floating animation.
+
+- Approximately 4–6px movement.
+- Approximately 3-second cycle.
+- Ease-in-out.
+- Infinite repetition.
+
+The result should feel like a small 3D device hovering above the webpage.
+
+### ANIMATED WAVEFORM
+
+Place approximately 9–15 short vertical waveform bars directly below or beside the orb.
+
+Use rounded ends.
+
+Vary their heights.
+
+Animate them with slightly different delays.
+
+Use the existing brand colour.
+
+Keep them compact and premium.
+
+### SUPPORTING INFORMATION PILL
+
+Near the microphone, display a small premium label.
+
+Line 1:
+
+"AI VOICE ASSISTANT"
+
+Line 2:
+
+"● ACTIVE NOW"
+
+Line 3:
+
+"Tap to talk · Get a free quote"
+
+Use a green status dot only when the service is actually online.
+
+Do not claim ACTIVE NOW if the service is not operational.
+
+If not connected, show an honest alternative such as:
+
+"VOICE ASSISTANT"
+
+"Tap to enquire"
+
+The label should be easy to read and should use the brand's typography.
+
+### HOVER BEHAVIOUR
+
+When hovered:
+- Orb slightly scales up.
+- Rings become slightly more visible.
+- Floating position rises gently.
+- CTA text becomes more prominent.
+- Smooth 150–250ms transition.
+
+### CLICK BEHAVIOUR
+
+Clicking the microphone opens the full voice assistant card.
+
+Do not merely enlarge the microphone.
+
+Do not redirect away from the website.
+
+---
+
+## C. OPEN STATE — PREMIUM GLASSMORPHISM VOICE INTERFACE
+
+Desktop card dimensions:
+
+- Width approximately 360–410px.
+- Height approximately 490–560px.
+- Maximum height constrained by viewport.
+
+Position:
+
+Bottom-right, positioned above or immediately beside the floating microphone.
+
+### GLASSMORPHISM APPEARANCE
+
+Use:
+
+- Semi-transparent brand-compatible surface.
+- Real backdrop blur.
+- Subtle translucent border.
+- Soft shadow.
+- Layered visual depth.
+- Rounded corners.
+- Existing website colour identity.
+- Refined brand-colour highlights.
+
+Do not use an unrelated purple card.
+
+### EXACT CARD STRUCTURE — TOP TO BOTTOM
+
+**1. HEADER**
+
+Left:
+Small microphone or waveform icon.
+
+Text:
+"AI VOICE ASSISTANT"
+
+Supporting text:
+"Here whenever you need us"
+
+Right:
+Circular X close button.
+
+**2. STATUS**
+
+Small status dot.
+
+Text:
+"ONLINE · READY TO HELP"
+
+Only show online when genuinely operational.
+
+**3. MAIN HEADING**
+
+"Let's talk about your project."
+
+Supporting copy:
+
+"Tell us what you need. We'll help you find the right solution."
+
+**4. LARGE CENTRE MICROPHONE**
+
+Create a larger 100–115px version of the same brand-coloured 3D microphone orb.
+
+Include:
+- Same microphone silhouette.
+- Same dimensional construction.
+- Expanding rings.
+- Subtle lighting.
+- Floating or pulsing animation.
+
+The orb must remain visually consistent with the closed widget.
+
+**5. VOICE STATE**
+
+Idle:
+"Ready when you are"
+
+Listening:
+"I'm listening..."
+
+Processing:
+"Just a moment..."
+
+Speaking:
+"Speaking..."
+
+Microphone permission denied:
+"Microphone access is needed to talk."
+
+Connection error:
+"Voice connection unavailable."
+
+**6. AUDIO WAVEFORM**
+
+Place approximately 15–25 animated bars below the main microphone.
+
+Use the brand colour.
+
+During listening or speech, animate based on actual audio amplitude where supported.
+
+**7. PRIMARY ACTION BUTTON**
+
+Large rounded pill button.
+
+Idle:
+"Start Talking"
+
+Listening:
+"Stop Listening"
+
+Connecting:
+"Connecting..."
+
+The button must actually trigger the appropriate voice functionality.
+
+**8. TEXT ALTERNATIVE**
+
+"Prefer typing? Send us a message instead."
+
+Open a text-based chat or direct the visitor to the genuine contact system.
+
+**9. QUICK QUESTION PROMPTS**
+
+Display three small selectable chips:
+
+- "I need a quote."
+- "What services do you offer?"
+- "Do you cover my area?"
+
+Adapt wording to the actual business.
+
+**10. FINAL CTA**
+
+"Need a formal quotation?"
+
+Button:
+
+"Get a Free Quote →"
+
+Navigate to the correct quote/contact destination.
+
+### CARD ANIMATION
+
+Opening:
+- Fade-in.
+- Move upward approximately 12px.
+- Scale from 0.97 to 1.
+- Approximately 220ms.
+
+Closing:
+- Fade-out.
+- Move down slightly.
+
+Do not create an excessive animation.
+
+---
+
+## D. REAL VOICE FUNCTIONALITY
+
+The widget must be a genuine voice-assistant interface when integration is available.
+
+Use an existing configured voice provider or create a secure integration layer for a suitable speech-to-speech service.
+
+The assistant represents the actual business.
+
+Its responsibilities:
+
+1. Greet visitors.
+2. Understand their service requirements.
+3. Answer common service questions.
+4. Explain business processes.
+5. Check relevant coverage information.
+6. Ask about the project.
+7. Understand urgency.
+8. Collect job details.
+9. Help request quotations.
+10. Collect contact information with consent.
+11. Direct emergency customers to the actual phone number when appropriate.
+
+### DEFAULT GREETING
+
+"Hi! Thanks for visiting [BUSINESS NAME]. I'm the virtual assistant. What can I help you with today?"
+
+It must honestly identify itself as a virtual assistant.
+
+### CONVERSATION EXAMPLE
+
+Customer:
+
+"I need a quote for a roof replacement."
+
+Assistant:
+
+"Of course. Is this for your home or a commercial property?"
+
+Customer:
+
+"It's my home."
+
+Assistant:
+
+"Thanks. Which town or postcode is the property in?"
+
+Customer:
+
+"Exeter."
+
+Assistant:
+
+"Great. Do you have any photographs of the existing roof, or would you prefer us to arrange an assessment?"
+
+This is a behavioural example only.
+
+Adapt the conversation to the actual trade.
+
+Ask one question at a time.
+
+Do not overwhelm the visitor.
+
+Never invent availability, pricing, technical claims or appointment confirmations.
+
+### TECHNICAL REQUIREMENTS
+
+- Secure server-side API handling.
+- No exposed API secrets.
+- Real microphone input.
+- Real audio output where supported.
+- Browser permission handling.
+- Voice state management.
+- Listening and speaking indicators.
+- Connection state.
+- Processing state.
+- Error handling.
+- Network failure handling.
+- Unsupported-browser fallback.
+- User cancellation.
+- Text alternative.
+- Appropriate cleanup.
+- No automatic microphone activation on page load.
+- No fake conversation transcripts.
+- No simulated AI responses.
+
+If there is no configured voice provider, implement the complete visual experience and honest fallback to contact/quote/WhatsApp.
+
+The widget must never pretend to be a live AI service if it is not connected.
+
+Lazy-load heavy voice dependencies only when required.
+
+---
+
+# 19. INTERACTIVE INSTANT QUOTE CALCULATOR
+
+Create a genuinely functioning multi-step quote builder.
+
+It must collect useful project information and reduce friction.
+
+It must adapt its questions according to the actual selected service.
+
+## CALCULATOR ENTRY SECTION
+
+Headline:
+
+"Let's work out what your project might involve."
+
+Description:
+
+"Answer a few quick questions and we'll help you understand the next step."
+
+Button:
+
+"Start My Estimate →"
+
+Click opens a premium calculator interface or dedicated calculator page.
+
+## STEP 01 — SERVICE SELECTION
+
+Heading:
+
+"What do you need help with?"
+
+Display actual business services as selectable visual cards.
+
+Each card:
+- Service name.
+- Relevant icon.
+- One-line explanation.
+
+Button:
+
+"Continue →"
+
+## STEP 02 — PROJECT DETAILS
+
+Heading:
+
+"Tell us a little more about the work."
+
+Dynamic questions depending on selected service.
+
+Examples:
+
+Roofing:
+- Repair or replacement?
+- Type of roof.
+- Property type.
+- Approximate project size.
+- Visible damage?
+- Existing roof material?
+
+Plumbing:
+- Repair or installation?
+- Which plumbing system or fixture?
+- Is there a leak?
+- How urgent is the issue?
+- Property type?
+
+Electrical:
+- Installation, repair or upgrade?
+- Type of electrical work.
+- Property type.
+- Any existing issues?
+- Number of rooms or circuits where relevant?
+
+Kitchen fitting:
+- New kitchen or replacement?
+- Kitchen dimensions.
+- Number of units.
+- Worktop requirements.
+- Plumbing/electrical changes.
+
+These examples are conditional, not universal.
+
+## STEP 03 — LOCATION AND TIMING
+
+Heading:
+
+"Where is your project?"
+
+Fields:
+- Postcode / town.
+- Location.
+- Preferred timeframe.
+
+Options:
+- As soon as possible.
+- Within a week.
+- Within a month.
+- Just planning.
+- Flexible.
+
+Use appropriate choices for the business.
+
+## STEP 04 — PROJECT SUMMARY
+
+Show:
+- Selected service.
+- Project details.
+- Property type.
+- Location.
+- Urgency.
+- All previous answers.
+
+Allow editing.
+
+## STEP 05 — ESTIMATE / RESULT
+
+If the business has verified pricing rules:
+
+Display a real indicative estimate calculated from the configured pricing system.
+
+Clearly label the amount as indicative.
+
+If no reliable pricing data exists, show:
+
+"Your project needs a tailored quotation."
+
+Supporting text:
+
+"We've collected the important details. Send them to our team and we'll help you take the next step."
+
+Never manufacture a numerical estimate.
+
+## FINAL LEAD CAPTURE
+
+Fields:
+- Name.
+- Phone number.
+- Email.
+
+Buttons:
+"Request My Quote →"
+
+"Continue on WhatsApp"
+
+The collected information must actually be submitted through a configured backend or sent using a reliable authorised integration.
+
+### CALCULATOR DESIGN
+
+- Visible progress indicator.
+- Step number.
+- Back button.
+- Continue button.
+- Selected state for cards.
+- Inline validation.
+- Smooth transitions.
+- Mobile-first layout.
+- Answers preserved when moving backwards.
+- Loading state.
+- Real success state.
+- Real error state.
+
+Keep the interaction easy and intuitive.
+
+---
+
+# 20. GLOBAL CONTACT AND ENQUIRY SYSTEM
+
+Every page must have an appropriate way to enquire.
+
+Use contextual CTAs rather than showing the same generic button everywhere.
+
+Examples:
+
+Homepage:
+
+"Get a Quote →"
+
+Roofing page:
+
+"Request a Roofing Quote →"
+
+EV installation page:
+
+"Get an EV Charger Quote →"
+
+Cost guide:
+
+"Get a Quote for Your Project →"
+
+Emergency page:
+
+"Call Now"
+
+Use actual phone and WhatsApp destinations.
+
+## SHORT CALLBACK FORM
+
+For visitors who want a quick response:
+
+- Name.
+- Phone.
+- Preferred contact method.
+- Short enquiry.
+
+Button:
+
+"Request a Callback →"
+
+## DETAILED PROJECT QUOTE FORM
+
+Use a clean, single-column or carefully structured form.
+
+Required:
+1. Full Name.
+2. Phone Number.
+3. Service Required.
+4. Postcode / Location.
+5. Project Description.
+
+Email and preferred contact method can be included according to the business's needs.
+
+Optional fields:
+- Urgency.
+- Budget.
+- Property type.
+- Photos upload.
+- Full property address.
+- Additional project requirements.
+- Preferred contact time.
+
+Avoid showing every optional field by default.
+
+Use conditional fields to keep the initial form short.
+
+Allow visitors to request a quote without completing unnecessary questions.
+
+Every service-specific form must preselect its relevant service.
+
+Validate all fields.
+
+Show genuine confirmation only after a successful submission.
+
+If no backend exists, prepare the proper integration interface and provide genuine phone/WhatsApp contact alternatives.
+
+---
+
+# 21. GOOGLE MAPS AND LOCAL DISCOVERY
+
+Create a useful Find Us / Areas experience.
+
+Display:
+- Verified address where appropriate.
+- Actual service-area towns.
+- Genuine location marker.
+- Google Maps integration or link.
+- Directions CTA.
+- Area-specific service links.
+
+If the business operates from a private residence, do not expose it publicly without authorisation.
+
+For mobile service businesses, show service-area coverage rather than implying a public office.
+
+Lazy-load maps.
+
+---
+
+# 22. GLOBAL FOOTER
+
+Use a unified premium footer on every page.
+
+Desktop: Four-column layout.
+
+COLUMN 1 — BUSINESS
+
+- Logo.
+- Short description.
+- Service area.
+- Social links.
+
+COLUMN 2 — SERVICES
+
+- Main service links.
+- View All Services.
+
+COLUMN 3 — QUICK LINKS
+
+- About.
+- Our Work.
+- Reviews.
+- Areas.
+- How We Work.
+- Contact.
+
+COLUMN 4 — GET IN TOUCH
+
+- Phone.
+- WhatsApp.
+- Email.
+- Public address.
+- Opening hours where verified.
+
+BOTTOM BAR:
+
+- Copyright.
+- Privacy Policy.
+- Terms.
+- Other relevant legal information.
+
+Use the existing brand's dark footer colour and typography.
+
+Mobile:
+- Stack columns.
+- Use compact accordion groups if useful.
+- Maintain readable spacing.
+
+---
+
+# 23. INTERNAL LINKING AND CONNECTED CONTENT SYSTEM
+
+This requirement is extremely important.
+
+The website must feel interconnected rather than like a collection of unrelated pages.
+
+Implement contextual links between:
+
+Services ↔ Individual Services.
+
+Services ↔ Cost Guides.
+
+Individual Services ↔ Common Problems.
+
+Individual Services ↔ Projects.
+
+Individual Services ↔ Service Locations.
+
+Individual Services ↔ Relevant Reviews.
+
+Cost Guides ↔ Related Services.
+
+Problem Pages ↔ Relevant Services.
+
+Areas ↔ Location Pages.
+
+Projects ↔ Services.
+
+Reviews ↔ Services.
+
+Company ↔ How We Work.
+
+Company ↔ Team.
+
+Every important page should have relevant pathways to another useful page.
+
+Use descriptive anchor text.
+
+Do not force irrelevant internal links.
+
+Create breadcrumbs for nested pages.
+
+Add useful related-content cards where appropriate.
+
+---
+
+# 24. MOBILE EXPERIENCE
+
+All features must work properly on mobile.
+
+Implement:
+
+- Compact utility bar.
+- Mobile navigation.
+- Tap-based accordion menu.
+- Responsive hero.
+- Touch-friendly CTAs.
+- Responsive service cards.
+- Mobile project galleries.
+- Vertical process timelines.
+- Mobile quote calculator.
+- Responsive forms.
+- Mobile Maps.
+- Floating brand-coloured microphone.
+- Responsive glassmorphism voice card.
+- Readable reviews.
+- Compact footer.
+
+Voice widget must not overlap:
+- Primary CTA.
+- Calculator controls.
+- Contact form submit button.
+- Mobile navigation.
+- Sticky phone/contact bar.
+
+Respect mobile safe areas and viewport constraints.
+
+---
+
+# 25. PERFORMANCE ENGINEERING
+
+Keep the website fast even after all additional functionality has been implemented.
+
+Target Google Core Web Vitals:
+
+- LCP ≤ 2.5 seconds.
+- INP ≤ 200ms.
+- CLS ≤ 0.1.
+
+Implement:
+
+1. WebP/AVIF image optimisation.
+2. Responsive image dimensions.
+3. Lazy loading below the fold.
+4. Explicit image sizes.
+5. Optimised font loading.
+6. Lightweight CSS animations.
+7. Lazy-loaded maps.
+8. Lazy-loaded voice provider.
+9. Deferred non-essential scripts.
+10. Avoid unnecessary JavaScript dependencies.
+11. Avoid expensive continuous rendering.
+12. Optimised component structure.
+13. Minimise layout shifts.
+14. Respect reduced-motion settings.
+
+Initial hero, navigation and primary contact functionality must not depend on large external integrations.
+
+---
+
+# 26. TECHNICAL SEO AND LOCAL SEO
+
+Every indexable page must have:
+
+- Unique title tag.
+- Unique meta description.
+- One clear H1.
+- Proper H2/H3 hierarchy.
+- Descriptive URL.
+- Relevant alt text.
+- Contextual internal links.
+- Canonical URL where appropriate.
+- Open Graph metadata.
+- Social sharing metadata.
+
+Where appropriate, implement:
+- LocalBusiness schema or applicable subtype.
+- Organization.
+- Service.
+- BreadcrumbList.
+
+Only use real business information.
+
+Do not invent:
+- Ratings.
+- Reviews.
+- Address.
+- Opening hours.
+- Geographic coordinates.
+- Certifications.
+- Service locations.
+
+Location pages must contain genuinely useful local content.
+
+Avoid keyword stuffing.
+
+Avoid duplicated service pages.
+
+Do not claim guaranteed search rankings.
+
+---
+
+# 27. ANALYTICS AND CONVERSION EVENTS
+
+Preserve any existing configured analytics integrations.
+
+Prepare event tracking for:
+
+- `phone_click`
+- `whatsapp_click`
+- `quote_click`
+- `callback_request`
+- `form_start`
+- `form_submit`
+- `calculator_start`
+- `calculator_complete`
+- `voice_widget_open`
+- `voice_conversation_complete`
+- `service_page_cta_click`
+- `cost_guide_view`
+- `project_view`
+- `google_maps_click`
+- `review_link_click`
+
+Use existing GA4 / GTM configuration if available.
+
+Do not invent tracking IDs.
+
+---
+
+# 28. SECURITY, ACCESSIBILITY AND INTEGRATION RELIABILITY
+
+Ensure:
+
+- Semantic HTML.
+- Proper heading hierarchy.
+- Keyboard navigation.
+- Accessible focus indicators.
+- Labelled form inputs.
+- Readable colour contrast.
+- Image alt text.
+- Reduced-motion support.
+- Error handling.
+- Secure form validation.
+- Server-side API credentials.
+- Appropriate spam prevention.
+- No sensitive information exposed.
+- No fake external service functionality.
+
+For voice integrations:
+- Never expose private API keys.
+- Never capture microphone data without consent.
+- Never start listening automatically.
+- Handle permission denial.
+- Provide clear stop/close controls.
+
+---
+
+# 29. IMPLEMENTATION ORDER
+
+Follow this exact implementation sequence.
+
+PHASE 01 — AUDIT
+
+Inspect existing project and design system.
+
+PHASE 02 — GLOBAL CONFIGURATION
+
+Establish business data and design variables.
+
+PHASE 03 — GLOBAL HEADER
+
+Implement both header bars, sticky navigation, and responsive behaviour.
+
+PHASE 04 — MEGA MENUS
+
+Implement Services and Company menus exactly as specified.
+
+PHASE 05 — PAGE ROUTING
+
+Create real multi-page routes.
+
+PHASE 06 — HOMEPAGE
+
+Implement all 16 Homepage sections in their specified order.
+
+PHASE 07 — SERVICE PAGES
+
+Create detailed, business-specific individual service pages.
+
+PHASE 08 — CONTENT ECOSYSTEM
+
+Implement cost guides, problem pages, FAQs, and customer Q&A where applicable.
+
+PHASE 09 — COMPANY PAGES
+
+Implement Why Us, How We Work, Team and accreditation pages where supported.
+
+PHASE 10 — PROJECTS, REVIEWS AND AREAS
+
+Implement the complete supporting page system.
+
+PHASE 11 — CONTACT SYSTEM
+
+Implement callback and detailed quote forms.
+
+PHASE 12 — INTERACTIVE FEATURES
+
+Implement:
+- Quote calculator.
+- Brand-coloured 3D voice widget.
+- Glassmorphism voice card.
+- Review QR experience.
+- Google Maps.
+ 
+PHASE 13 — PERFORMANCE AND SEO
+
+Optimise code, assets, content, responsiveness, and technical SEO.
+
+PHASE 14 — QUALITY ASSURANCE
+
+Test all pages and interactions.
+
+Do not skip phases.
+
+Do not stop after the Homepage.
+
+---
+
+# 30. FINAL QUALITY ASSURANCE CHECKLIST
+
+## HEADER
+- Two-row header exists.
+- Top utility information is correct.
+- Main navigation matches the specification.
+- Sticky behaviour works.
+- Both mega-menus work on desktop.
+- Mobile navigation works.
+
+## MEGA MENUS
+- Services menu has dark left panel.
+- Services menu has up to 8 cards in a 2×4 grid.
+- Services bottom groups exist.
+- Company menu has left information panel.
+- Company menu has up to 10 cards in a 2×5 grid.
+- Smooth hover behaviour.
+- No clipping or flickering.
+
+## HOMEPAGE
+- All 16 sections included in order.
+- Real business information.
+- Strong customer-focused copy.
+- Functional CTAs.
+
+## SERVICE PAGES
+- Individual page for every major service.
+- Detailed service explanations.
+- Relevant cost information.
+- Specific process.
+- Real projects.
+- Relevant testimonials.
+- Questions and answers.
+- Related content.
+- Embedded enquiry form.
+- No generic duplicated copy.
+
+## OTHER PAGES
+- Areas.
+- Projects.
+- Reviews.
+- About.
+- How We Work.
+- Contact.
+- Cost guides where applicable.
+- Problem pages where applicable.
+- Proper internal links.
+
+## VOICE WIDGET
+- Uses existing brand colours.
+- No arbitrary purple.
+- 3D dimensional microphone.
+- White/contrasting microphone silhouette.
+- Expanding animated rings.
+- Animated waveform.
+- Floating movement.
+- Status pill.
+- Premium glassmorphism open card.
+- Working close and open actions.
+- Clear voice states.
+- Real backend integration where configured.
+- Honest fallback otherwise.
+
+## CALCULATOR
+- Multiple steps.
+- Conditional questions.
+- Correct calculations if verified pricing exists.
+- No fabricated estimates.
+- Summary.
+- Working enquiry submission or honest fallback.
+
+## PERFORMANCE
+- Responsive.
+- Optimised images.
+- Lazy loading.
+- No unnecessary heavy libraries.
+- No major console errors.
+- Fast initial rendering.
+
+## FUNCTIONALITY
+- Working navigation.
+- Working links.
+- Working forms.
+- Working phone links.
+- Working WhatsApp.
+- Correct QR code destination.
+- Correct Maps destination.
+- Accessible controls.
+
+Fix implementation errors before finishing.
+
+---
+
+# 31. FINAL EXECUTION DIRECTIVE
+
+You must now implement the complete website transformation in the EXISTING codebase.
+
+The existing website design is the design source of truth.
+
+This prompt is the architecture, content, interaction, conversion, and implementation source of truth.
+
+The reference website is a source of structural inspiration for rich subpage content and professional navigation.
+
+**DO NOT CREATE GENERIC SUBPAGES.**
+
+**DO NOT SIMPLIFY THE MEGA MENUS.**
+
+**DO NOT TURN THE VOICE ASSISTANT INTO A BASIC MICROPHONE ICON.**
+
+**DO NOT USE A PURPLE VOICE WIDGET UNLESS PURPLE IS AN EXISTING BRAND COLOUR.**
+
+**DO NOT INVENT BUSINESS INFORMATION.**
+
+**DO NOT STOP AFTER CREATING THE HOMEPAGE.**
+
+Every major service needs a properly developed page.
+
+Every page must be connected to the rest of the website.
+
+Every interactive element must work or have an honest integration fallback.
+
+Every new component must preserve the existing website's visual identity.
+
+The final website must feel like an established, premium digital platform built specifically for this business, rather than a generic AI-generated landing page with additional routes.
+
+START AUDITING THE EXISTING CODEBASE AND IMPLEMENT THE COMPLETE SYSTEM NOW.
+
+At the end, provide a short implementation report containing:
+
+1. Pages created.
+2. Existing pages improved.
+3. Header and mega-menu implementation.
+4. Service-page content completed.
+5. Interactive features implemented.
+6. Real integrations operational.
+7. Integrations requiring credentials.
+8. Missing business data.
+9. Build and testing results.
+
+**FOLLOW THE COMPLETE SPECIFICATION. IMPLEMENT THE WEBSITE. DO NOT MERELY DESCRIBE IT.**
